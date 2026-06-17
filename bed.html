@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Beds</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color:  #d6ca1a;
+    }
+
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <h1>Modern Beds</h1>
+  </header>
+
+  <div class="products">
+    <div class="product-card">
+      <img src= "https://i5.walmartimages.com/seo/LuXeo-Pacifica-King-Size-Tufted-Upholstered-Platform-Contemporary-Bed-in-Gray-Fabric_6c0702c4-12c7-4954-b063-651aa21d72a2_4.8ed5ad338576fa36fe5f9e098382005c.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF" alt="Bed">
+      <h3>LuXeo Pacifica King-Size Tufted Upholstered Platform Contemporary Bed in Gray Fabric</h3>
+      <p>Price: ₹30,000</p>
+     <button onclick="addToOrders(
+  'LuXeo Pacifica King-Size Tufted Upholstered Platform Contemporary Bed in Gray Fabric','₹70,000','https://i5.walmartimages.com/seo/LuXeo-Pacifica-King-Size-Tufted-Upholstered-Platform-Contemporary-Bed-in-Gray-Fabric_6c0702c4-12c7-4954-b063-651aa21d72a2_4.8ed5ad338576fa36fe5f9e098382005c.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF'
+  )">
+   <b>Buy Now</b>
+</button>
+    </div>
+
+     <div class="product-card">
+      <img src="https://i5.walmartimages.com/seo/Baxton-Studio-Camile-Modern-and-Contemporary-Grey-Fabric-Upholstered-4-Drawer-Storage-Platform-Bed-Multiple-Sizes_9c84092c-3dda-45f2-9a29-140077b784e9_1.f7389cf961572d6c2952f064d2f4ed2c.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF" alt="Bed">
+      <h3>Baxton Studio Camile Modern and Contemporary Grey Fabric Upholstered 4-Drawer Storage Platform Bed, Multiple Sizes</h3>
+      <p>Price: ₹45,000</p>
+    <button onclick="addToOrders(
+  'Baxton Studio Camile Modern and Contemporary Grey Fabric Upholstered 4-Drawer Storage Platform Bed, Multiple Sizes','₹45,000','https://i5.walmartimages.com/seo/Baxton-Studio-Camile-Modern-and-Contemporary-Grey-Fabric-Upholstered-4-Drawer-Storage-Platform-Bed-Multiple-Sizes_9c84092c-3dda-45f2-9a29-140077b784e9_1.f7389cf961572d6c2952f064d2f4ed2c.jpeg?odnHeight=640&odnWidth=640&odnBg=FFFFFF')">
+   <b>Buy Now</b>
+    </div>
+
+    <div class="product-card">
+  <img src="https://www.ulcdn.net/images/products/920137/product/Baltoro_High_Gloss_Hydraulic_Storage_Bed_Queen_LP.jpg?1722318535" alt="bed">
+  <h3>Baltoro Engineered Wood Queen Size Hydraulic Storage Bed in White Finish</h3>
+  <p>Price: ₹35,000</p>
+  <button onclick="addToOrders('Baltoro Engineered Wood Queen Size Hydraulic Storage Bed in White Finish','₹35,000','https://www.ulcdn.net/images/products/920137/product/Baltoro_High_Gloss_Hydraulic_Storage_Bed_Queen_LP.jpg?1722318535')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://i.ebayimg.com/images/g/bNgAAOSwjvhoSm-I/s-l500.webp" alt="bed">
+  <h3>Full Size Upholstered Platform Bed Frame with Adjustable Headboard No Box Spring</h3>
+  <p>Price: ₹39,599</p>
+  <button onclick="addToOrders('Full Size Upholstered Platform Bed Frame with Adjustable Headboard No Box Spring','₹39,599','https://i.ebayimg.com/images/g/bNgAAOSwjvhoSm-I/s-l500.webp')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://i.ebayimg.com/images/g/gA4AAeSwY7VoOqp2/s-l500.webp" alt="Bed">
+  <h3>Luxury Velvet Upholstered Platform Bed Frame, Adjustable ,No Box Spring Needed</h3>
+  <p>Price: ₹40,999</p>
+  <button onclick="addToOrders('Luxury Velvet Upholstered Platform Bed Frame, Adjustable ,No Box Spring Needed','₹40,999','https://i.ebayimg.com/images/g/gA4AAeSwY7VoOqp2/s-l500.webp')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://i.ebayimg.com/images/g/PdgAAOSw9SBoIlhG/s-l500.webp" alt="Bed">
+  <h3>Floating Bed Frame Full Size with LED Lights and Charging Station, 14 Inch </h3>
+  <p>Price: ₹50,900</p>
+  <button onclick="addToOrders('Floating Bed Frame Full Size with LED Lights and Charging Station, 14 Inch','₹50,900','https://i.ebayimg.com/images/g/PdgAAOSw9SBoIlhG/s-l500.webp')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://ii1.pepperfry.com/media/catalog/product/k/o/494x544/kosmo-florence-queen-size-bed-with-storage-in-vermount-finish-by-spacewood-kosmo-florence-queen-size-krgisw.jpg" alt="Bed">
+  <h3>Kosmo Florence Queen Size Bed in Vermount Finish with Box Storage</h3>
+  <p>Price: ₹47,000</p>
+  <button onclick="addToOrders('Kosmo Florence Queen Size Bed in Vermount Finish with Box Storage','₹47,000','https://ii1.pepperfry.com/media/catalog/product/k/o/494x544/kosmo-florence-queen-size-bed-with-storage-in-vermount-finish-by-spacewood-kosmo-florence-queen-size-krgisw.jpg')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://ii1.pepperfry.com/media/catalog/product/y/u/494x544/yume-king-size-bed-with-box-storage-in-regato-walnut-colour-by-mintwud-yume-king-size-bed-with-box-s-d2yfow.jpg" alt="Bed">
+  <h3>Yume King Size Bed In Walnut Finish With Headboard & Box Storage</h3>
+  <p>Price: ₹39,100</p>
+  <button onclick="addToOrders('Yume King Size Bed In Walnut Finish With Headboard & Box Storage','₹39,100','https://ii1.pepperfry.com/media/catalog/product/y/u/494x544/yume-king-size-bed-with-box-storage-in-regato-walnut-colour-by-mintwud-yume-king-size-bed-with-box-s-d2yfow.jpg')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://ii1.pepperfry.com/media/catalog/product/s/o/494x544/souma-single-bed-with-headboard-storage-in-walnut-bronze-finish-by-mintwud-souma-single-bed-with-hea-h4bd7x.jpg" alt="Bed">
+  <h3>Souma Single Bed In Walnut Bronze Finish With Headboard</h3>
+  <p>Price: ₹40,999</p>
+  <button onclick="addToOrders('Souma Single Bed In Walnut Bronze Finish With Headboard','₹40,999','https://ii1.pepperfry.com/media/catalog/product/s/o/494x544/souma-single-bed-with-headboard-storage-in-walnut-bronze-finish-by-mintwud-souma-single-bed-with-hea-h4bd7x.jpg')"><b>Buy Now</b></button>
+</div>
+
+<div class="product-card">
+  <img src="https://ii1.pepperfry.com/media/catalog/product/m/a/494x544/mayur-solid-wood-queen-size-bed-with-drawer-storage-in-honey-oak-finish-by-mudramark-mayur-solid-woo-7gxhqe.jpg" alt="Bed">
+  <h3>Mayur Sheesham Wood Queen Size Bed In Honey Oak Finish With Drawer Storage</h3>
+  <p>Price: ₹70,000</p>
+  <button onclick="addToOrders('Mayur Sheesham Wood Queen Size Bed In Honey Oak Finish With Drawer Storage','₹70,000','https://ii1.pepperfry.com/media/catalog/product/m/a/494x544/mayur-solid-wood-queen-size-bed-with-drawer-storage-in-honey-oak-finish-by-mudramark-mayur-solid-woo-7gxhqe.jpg')"><b>Buy Now</b></button>
+</div>
+  </div>
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+
+</script>
+</body>
+</html>

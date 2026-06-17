@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Decor Mania Login</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+        body {
+      font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  background-image: url('https://wallpaperaccess.com/full/2593042.jpg'); /* Your uploaded image */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 20px;
+        }
+    
+
+    /* Logo styling */
+    .logo {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+
+    .login-container {
+      width: 90%;
+      max-width: 900px;
+      background: rgb(248, 246, 246);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      margin: auto;
+    }
+
+    .left-box {
+      flex: 1;
+      background: #59b4c0;
+      color: white;
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left-box h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .left-box span {
+      font-weight: bold;
+      font-size: 2.5rem;
+    }
+
+    .left-box p {
+      margin-top: 10px;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .right-box {
+      flex: 1;
+      padding: 40px 30px;
+    }
+
+    .right-box h2 {
+      margin-bottom: 10px;
+      font-size: 1.5rem;
+      color: #2f3640;
+    }
+
+    .right-box p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    form label {
+      display: block;
+      font-size: 0.9rem;
+      margin-top: 15px;
+    }
+
+    form input[type="email"],
+    form input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .remember {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  gap: 8px; /* Adds clean spacing */
+}
+
+.remember input[type="checkbox"] {
+  margin: 0;
+  transform: scale(1.2); /* optional: makes checkbox slightly bigger */
+}
+
+.remember label {
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+}
+
+    button[type="submit"] {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background-color: #63cdda;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .links {
+      margin-top: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+    }
+
+    .links a {
+      color: #555;
+      text-decoration: none;
+    }
+
+    .links a strong {
+      color: #63cdda;
+    }
+   @media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .left-box, .right-box {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .left-box h1 {
+    font-size: 1.8rem;
+  }
+
+  .left-box span {
+    font-size: 2rem;
+  }
+
+  .right-box h1 {
+    font-size: 1.6rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  
+
+  <!-- 💻 Login box -->
+  <div class="login-container">
+    <div class="left-box">
+      <b><h1>Welcome to<br><span>Decor Mania</span></h1></b>
+      <p>Welcome to Decor Mania – Your Comfort, Our Craft." Discover modern furniture that fits your lifestyle perfectly. "Furnish Your Dreams with Decor Mania." Elegant designs. Affordable prices. Delivered to your doorstep..</p>
+    </div>
+    <div class="right-box">
+      <h1>LOGIN</h1>
+      <p>Welcome! to Decor Mania here you buy anything you want for house decoration</p>
+      
+      <form id="loginForm">
+       <b> <label for="email">Email ID</label></b>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <b><label for="password">Password</label></b>
+        <input type="password" id="password" placeholder="Enter your password" required />
+
+        <div class="remember">
+          <input type="checkbox"id="remember"/>
+          <label for="remember">Accept & All cookies</label>
+        </div>
+
+        <button type="submit">LOGIN</button>
+      </form>
+
+      <div class="links">
+        <a href="#">New User? <strong>Signup</strong></a>
+        <a href="#">Forgot your password?</a>
+      </div>
+    </div>
+  </div>
+  <script>
+  document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+   window.location.href = "home.html";
+  });
+</script>
+
+</body>
+</html>

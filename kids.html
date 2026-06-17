@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Chairs</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color: #d6ca1a;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modern Lamps</h1>
+  </header>
+
+  <div class="products">
+  <div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT7RfxSMW7Cfq1iDUSBjr0mrn6lutnz6wcSp_CYsW1IwH5Gg__X2dgmiZ9s8kCGYQ6_FczVYcXcFdszDQnEOv93s_2l9nYXgbYiNFBqwLU" alt="kids">
+    <h3>Kids Rocket Ship Bed - Children's Bed With Themed Design</h3>
+    <p>Price: ₹25,000</p>
+    <button onclick="addToOrders('Kids Rocket Ship Bed - Childrens Bed With Themed Design','₹25,000','https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT7RfxSMW7Cfq1iDUSBjr0mrn6lutnz6wcSp_CYsW1IwH5Gg__X2dgmiZ9s8kCGYQ6_FczVYcXcFdszDQnEOv93s_2l9nYXgbYiNFBqwLU')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/41x+4cuUvJL.SX522.jpg" alt="kids">
+    <h3>Cute Cartoon Wall Light</h3>
+    <p>Price: ₹6,000</p>
+    <button onclick="addToOrders('Cute Cartoon Wall Light','₹6,000','https://m.media-amazon.com/images/I/41x+4cuUvJL.SX522.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://rforrabbit.com/cdn/shop/files/LittleGeniusWoodlandKidsStudyTable_1.jpg?v=1704186009&width=1800" alt="kids">
+    <h3>Little Genius Woodland Kids Study Table With Chair</h3>
+    <p>Price: ₹15,500</p>
+    <button onclick="addToOrders('Little Genius Woodland Kids Study Table With Chair','₹15,500','https://rforrabbit.com/cdn/shop/files/LittleGeniusWoodlandKidsStudyTable_1.jpg?v=1704186009&width=1800')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71FZFVMxnSL.jpg" alt="kids">
+    <h3>UJEAVETTE Kids Folding Chair Bed Shark Kids Sofa Chair</h3>
+    <p>Price: ₹6,599</p>
+    <button onclick="addToOrders('UJEAVETTE Kids Folding Chair Bed Shark Kids Sofa Chair','₹6,599','https://m.media-amazon.com/images/I/71FZFVMxnSL.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSP48h8gZStoptwyUqSoXtdqfdkq-1BSR3QjD6-iGSxoJxuYoKOft1Oo2_fEJzggtg_a55nAKerb8cuNRSbQh6y1d5TqLqLCA9-JH2pLoU" alt="kids">
+    <h3>Animal Themed Small Sheet Wardrobe Storage Rack For Kids , Blue</h3>
+    <p>Price: ₹25,000</p>
+    <button onclick="addToOrders('Animal Themed Small Sheet Wardrobe Storage Rack For Kids , Blue','₹25,000','https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSP48h8gZStoptwyUqSoXtdqfdkq-1BSR3QjD6-iGSxoJxuYoKOft1Oo2_fEJzggtg_a55nAKerb8cuNRSbQh6y1d5TqLqLCA9-JH2pLoU')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSXMRi1OKKpSI9SGJT5iV55wAPhznsZHFJeJ6rzGMuoOlk9ScSpFdGc-YoLAqf2aAifKm2AVLOhwtM1nlHf8pi9YYogA92JoewyW_Fg4hY" alt="kids">
+    <h3>Height Adjustable Children School Study Table with, Bookholder Slot, Storage</h3>
+    <p>Price: ₹9,000</p>
+    <button onclick="addToOrders('Height Adjustable Children School Study Table with, Bookholder Slot, Storage','₹9,000','https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSXMRi1OKKpSI9SGJT5iV55wAPhznsZHFJeJ6rzGMuoOlk9ScSpFdGc-YoLAqf2aAifKm2AVLOhwtM1nlHf8pi9YYogA92JoewyW_Fg4hY')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://ii1.pepperfry.com/media/catalog/product/e/l/494x544/ellora-kids-storage-cum-bookshelf-in-yellow-by-adona-ellora-kids-storage-cum-bookshelf-in-yellow-by--ialk1c.jpg" alt="kids">
+    <h3>Ellora Storage Cabinet in Yellow Colour</h3>
+    <p>Price: ₹9,500</p>
+    <button onclick="addToOrders('Ellora Storage Cabinet in Yellow Colour','₹9,500','https://ii1.pepperfry.com/media/catalog/product/e/l/494x544/ellora-kids-storage-cum-bookshelf-in-yellow-by-adona-ellora-kids-storage-cum-bookshelf-in-yellow-by--ialk1c.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://ii1.pepperfry.com/media/catalog/product/t/o/494x544/tot-cubby-fabric-pouffe-in-brown-colour--set-of-2--tot-cubby-fabric-pouffe-in-brown-colour--set-of-2-0o9ls5.jpg" alt="kids">
+    <h3>Tot Cubby Fabric Kids Chair In Brown Colour (Set Of 2)</h3>
+    <p>Price: ₹7,000</p>
+    <button onclick="addToOrders('Tot Cubby Fabric Kids Chair In Brown Colour (Set Of 2)','₹7,000','https://ii1.pepperfry.com/media/catalog/product/t/o/494x544/tot-cubby-fabric-pouffe-in-brown-colour--set-of-2--tot-cubby-fabric-pouffe-in-brown-colour--set-of-2-0o9ls5.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://images-eu.ssl-images-amazon.com/images/I/51RkUjGoIPL.AC_UL495_SR435,495.jpg" alt="kids">
+    <h3>Decor Chronicle Panda Hanging Lamp</h3>
+    <p>Price: ₹4,000</p>
+    <button onclick="addToOrders('Decor Chronicle Panda Hanging Lamp','₹4,000','https://images-eu.ssl-images-amazon.com/images/I/51RkUjGoIPL.AC_UL495_SR435,495.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://ii1.pepperfry.com/media/catalog/product/f/i/494x544/fire-bird-single-kids-bed-in-red-colour-fire-bird-single-kids-bed-in-red-colour-gco5ux.jpg" alt="kids">
+    <h3>Fire Bird Single Kids Bed In Red Colour</h3>
+    <p>Price: ₹15,000</p>
+    <button onclick="addToOrders('Fire Bird Single Kids Bed In Red Colour','₹15,000','https://ii1.pepperfry.com/media/catalog/product/f/i/494x544/fire-bird-single-kids-bed-in-red-colour-fire-bird-single-kids-bed-in-red-colour-gco5ux.jpg')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+</body>
+</html>

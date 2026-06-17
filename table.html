@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Chairs</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color:  #d6ca1a;
+    }
+     @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dining Table</h1>
+  </header>
+
+  <div class="products">
+  <div class="product-card">
+    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTv45W7WrJ7Ip85l_pu9JqPTyGSXaSZThyJK89PkDluDctYEQG7WPRWIFRS_qrnSsaNnUmB0LK5FQJdTwRxYFH_w91gmDhl_4rRN4qUvKc" alt="Table">
+    <h3>White Rectangular Sintered Stone Dining Table</h3>
+    <p>Price: ₹43,299</p>
+    <button onclick="addToOrders('White Rectangular Sintered Stone Dining Table','₹43,299','https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTv45W7WrJ7Ip85l_pu9JqPTyGSXaSZThyJK89PkDluDctYEQG7WPRWIFRS_qrnSsaNnUmB0LK5FQJdTwRxYFH_w91gmDhl_4rRN4qUvKc')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.etsystatic.com/28301696/r/il/84b73f/4966663930/il_1588xN.4966663930_f89s.jpg" alt="Table">
+    <h3>Handmade Oval Wooden Dining Table for 2</h3>
+    <p>Price: ₹14,000</p>
+    <button onclick="addToOrders('Handmade Oval Wooden Dining Table for 2','₹14,000','https://i.etsystatic.com/28301696/r/il/84b73f/4966663930/il_1588xN.4966663930_f89s.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.etsystatic.com/51688594/r/il/16329c/6876845711/il_1588xN.6876845711_4qlr.jpg" alt="Table">
+    <h3>Table for the home made of walnut wood and epoxy resin in blue color</h3>
+    <p>Price: ₹25,500</p>
+    <button onclick="addToOrders('Table for the home made of walnut wood and epoxy resin in blue color','₹25,500','https://i.etsystatic.com/51688594/r/il/16329c/6876845711/il_1588xN.6876845711_4qlr.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.etsystatic.com/59742776/r/il/db152f/7003014781/il_1588xN.7003014781_fit7.jpg" alt="Table">
+    <h3>Modern Industrial Square Dining Table</h3>
+    <p>Price: ₹23,599</p>
+    <button onclick="addToOrders('Modern Industrial Square Dining Table','₹23,599','https://i.etsystatic.com/59742776/r/il/db152f/7003014781/il_1588xN.7003014781_fit7.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0nMHmNN_G2YTqk7ni6_Qicae2LavZ-ZgSvaTSwoZuHjQlUBARRpfNoALl02k8crFdsYJj5OR4fU_YerBIfpSLq7yzlFO0DQ7wcCL_Cpo" alt="Table">
+    <h3>Chromium Modern Dinning Table</h3>
+    <p>Price: ₹36,999</p>
+    <button onclick="addToOrders('Chromium Modern Dinning Table','₹36,999','https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0nMHmNN_G2YTqk7ni6_Qicae2LavZ-ZgSvaTSwoZuHjQlUBARRpfNoALl02k8crFdsYJj5OR4fU_YerBIfpSLq7yzlFO0DQ7wcCL_Cpo')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTWUyOqcm9fYp7iNlsBCDQEHl1FngmDaB97WBk_z6TAa5d_i3U0lA4AIrJ8cojVTSae0MkpAm-qahOB_zBsmJVJ4-Gg1fPwPnqbQlNIEVQ" alt="Table">
+    <h3>Modern 6-Seater Dining Table with Chairs</h3>
+    <p>Price: ₹75,599</p>
+    <button onclick="addToOrders('Modern 6-Seater Dining Table with Chairs','₹75,599','https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTWUyOqcm9fYp7iNlsBCDQEHl1FngmDaB97WBk_z6TAa5d_i3U0lA4AIrJ8cojVTSae0MkpAm-qahOB_zBsmJVJ4-Gg1fPwPnqbQlNIEVQ')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://allianceinternationalstore.com/wp-content/uploads/2025/06/www_artfurnituredesign_com-image_47e746a5-a8f5-4a90-af92-85c9ecd4c96a.avif" alt="Table">
+    <h3>Luxury Butterfly Dining Table with stainless steel base</h3>
+    <p>Price: ₹80,000</p>
+    <button onclick="addToOrders('Luxury Butterfly Dining Table with stainless steel base','₹80,000','https://allianceinternationalstore.com/wp-content/uploads/2025/06/www_artfurnituredesign_com-image_47e746a5-a8f5-4a90-af92-85c9ecd4c96a.avif')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://allianceinternationalstore.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-07-at-16.42.26.avif" alt="Table">
+    <h3>Royal Dining Table Set</h3>
+    <p>Price: ₹75,000</p>
+    <button onclick="addToOrders('Royal Dining Table Set','₹75,000','https://allianceinternationalstore.com/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-07-at-16.42.26.avif')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://allianceinternationalstore.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-06-at-22.55.10.jpeg" alt="Table">
+    <h3>MODERN 4-SEATER DINING TABLE SET</h3>
+    <p>Price: ₹35,000</p>
+    <button onclick="addToOrders('MODERN 4-SEATER DINING TABLE SET','₹35,000','https://allianceinternationalstore.com/wp-content/uploads/2024/02/WhatsApp-Image-2024-02-06-at-22.55.10.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://allianceinternationalstore.com/wp-content/uploads/2023/01/96c673e00d3d400b80961239031b5fb2.png" alt="Table">
+    <h3>Space-Saving Dining Table 6-Seater Set</h3>
+    <p>Price: ₹50,000</p>
+    <button onclick="addToOrders('Space-Saving Dining Table 6-Seater Set','₹50,000','https://allianceinternationalstore.com/wp-content/uploads/2023/01/96c673e00d3d400b80961239031b5fb2.png')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Chairs</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color:  #d6ca1a;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modern Chairs</h1>
+  </header>
+
+ <div class="products">
+  <div class="product-card">
+    <img src="https://tse1.mm.bing.net/th?id=OIP.g3PaTe7brb4AT56z-21qaAHaHa&pid=Api&P=0&h=180%20%20%20more%20pic%20lke%20taht" alt="Chair">
+    <h3>Comfort sofa Chair</h3>
+    <p>Price: ₹1,299</p>
+    <button onclick="addToOrders('Comfort sofa Chair','₹1,299','https://tse1.mm.bing.net/th?id=OIP.g3PaTe7brb4AT56z-21qaAHaHa&pid=Api&P=0&h=180%20%20%20more%20pic%20lke%20taht')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i5.walmartimages.com/asr/cbc2dfd5-a09c-4a37-9cb7-55cf7391654a.023fd2c2d19bb714e357b43ad267edf8.jpeg" alt="Chair">
+    <h3>Simple and Eligant Chair for Living Room</h3>
+    <p>Price: ₹2,000</p>
+    <button onclick="addToOrders('Simple and Eligant Chair for Living Room','₹2,000','https://i5.walmartimages.com/asr/cbc2dfd5-a09c-4a37-9cb7-55cf7391654a.023fd2c2d19bb714e357b43ad267edf8.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/ad/99/d3/ad99d3331288bec48d03a9fa79ace88c.jpg" alt="Chair">
+    <h3>Leather And Wood Living Room Chairs</h3>
+    <p>Price: ₹2,500</p>
+    <button onclick="addToOrders('Leather And Wood Living Room Chairs','₹2,500','https://i.pinimg.com/originals/ad/99/d3/ad99d3331288bec48d03a9fa79ace88c.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://a.1stdibscdn.com/archivesE/upload/0/f_3506763/DANM1157_l.jpg" alt="Chair">
+    <h3>Elegant house Chair+indian pattern</h3>
+    <p>Price: ₹3,599</p>
+    <button onclick="addToOrders('Elegant house Chair+indian pattern','₹3,599','https://a.1stdibscdn.com/archivesE/upload/0/f_3506763/DANM1157_l.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/81tbUfUdXeL.__AC_SX300_SY300_QL70_ML2_.jpg" alt="Chair">
+    <h3>Office comfort rooling Chair</h3>
+    <p>Price: ₹2,999</p>
+    <button onclick="addToOrders('Office comfort rooling Chair','₹2,999','https://m.media-amazon.com/images/I/81tbUfUdXeL.__AC_SX300_SY300_QL70_ML2_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://images-na.ssl-images-amazon.com/images/I/81dhBRZp8jL._SL1500_.jpg" alt="Chair">
+    <h3>Modern, Most Comfortable Reclining Office Chairs + Footrests</h3>
+    <p>Price: ₹25,599</p>
+    <button onclick="addToOrders('Modern, Most Comfortable Reclining Office Chairs + Footrests','₹25,599','https://images-na.ssl-images-amazon.com/images/I/81dhBRZp8jL._SL1500_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/1a/f4/73/1af473f9260cccced7c1a31739980694.jpg" alt="Chair">
+    <h3>Living Room Swivel chair</h3>
+    <p>Price: ₹20,000</p>
+    <button onclick="addToOrders('Living Room Swivel chair','₹20,000','https://i.pinimg.com/originals/1a/f4/73/1af473f9260cccced7c1a31739980694.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://foter.com/photos/423/contemporary-high-back-wing-chair.jpeg" alt="Chair">
+    <h3>Tall High Back chair</h3>
+    <p>Price: ₹35,000</p>
+    <button onclick="addToOrders('Tall High Back chair','₹35,000','https://foter.com/photos/423/contemporary-high-back-wing-chair.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/99/c0/9e/99c09e328676c24a7910dc2970c58332.jpg" alt="Chair">
+    <h3>Luxorious Indoor Chaise Lounge Chairs</h3>
+    <p>Price: ₹45,000</p>
+    <button onclick="addToOrders('Luxorious Indoor Chaise Lounge Chairs','₹45,000','https://i.pinimg.com/originals/99/c0/9e/99c09e328676c24a7910dc2970c58332.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://cdn.listingmirror.com/940/1e32ccd4-548e-5b04-a267-f0264759fd3c/medium.jpg" alt="Chair">
+    <h3>Modern Chair Mid Century Velvet Fabric Recliner Sleeper Chaise Lounge, Black</h3>
+    <p>Price: ₹50,000</p>
+    <button onclick="addToOrders('Modern Chair Mid Century Velvet Fabric Recliner Sleeper Chaise Lounge, Black','₹50,000','https://cdn.listingmirror.com/940/1e32ccd4-548e-5b04-a267-f0264759fd3c/medium.jpg')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+  <script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+
+</body>
+</html>

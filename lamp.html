@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Lamps</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color: #d6ca1a;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modern Lamps</h1>
+  </header>
+<div class="products">
+  <div class="product-card">
+    <img src="https://images.woodenstreet.de/image/cache/data/kp-lamps-store/silver-aluminium-sleek-table-lamp-with-off-white-lamp-shade/updated/updated-new/KPL-1-810x702.jpg" alt="Lamp">
+    <h3>Modern Sleek Silver Table Lamp</h3>
+    <p>Price: ₹3,299</p>
+    <button onclick="addToOrders('Modern Sleek Silver Table Lamp','₹3,299','https://images.woodenstreet.de/image/cache/data/kp-lamps-store/silver-aluminium-sleek-table-lamp-with-off-white-lamp-shade/updated/updated-new/KPL-1-810x702.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/41x+4cuUvJL.SX522.jpg" alt="Lamp">
+    <h3>Cute Cartoon Wall Light</h3>
+    <p>Price: ₹12,000</p>
+    <button onclick="addToOrders('Cute Cartoon Wall Light','₹12,000','https://m.media-amazon.com/images/I/41x+4cuUvJL.SX522.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.oorjaa.in/cdn/shop/products/IMG_9340_1000x.jpg?v=1736780473" alt="Lamp">
+    <h3>Oyster Mushroom Pendant Lamp</h3>
+    <p>Price: ₹6,500</p>
+    <button onclick="addToOrders('Oyster Mushroom Pendant Lamp','₹6,500','https://www.oorjaa.in/cdn/shop/products/IMG_9340_1000x.jpg?v=1736780473')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/71h+oLfYlwL.SX522.jpg" alt="Lamp">
+    <h3>Curvella Design LED Hanging Light</h3>
+    <p>Price: ₹4,599</p>
+    <button onclick="addToOrders('Curvella Design LED Hanging Light','₹4,599','https://m.media-amazon.com/images/I/71h+oLfYlwL.SX522.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.oorjaa.in/cdn/shop/products/waves_crushed_1_1000x.jpg?v=1736780445" alt="Lamp">
+    <h3>Waves Ceiling Lamp</h3>
+    <p>Price: ₹25,000</p>
+    <button onclick="addToOrders('Waves Ceiling Lamp','₹25,000','https://www.oorjaa.in/cdn/shop/products/waves_crushed_1_1000x.jpg?v=1736780445')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.oorjaa.in/cdn/shop/products/hampi_4c3c9cb4-e565-4a1c-a4ae-2d0fd76d5771_1000x.jpg?v=1736780284" alt="Lamp">
+    <h3>Un-Block Bark Table Lamp</h3>
+    <p>Price: ₹5,599</p>
+    <button onclick="addToOrders('Un-Block Bark Table Lamp','₹5,599','https://www.oorjaa.in/cdn/shop/products/hampi_4c3c9cb4-e565-4a1c-a4ae-2d0fd76d5771_1000x.jpg?v=1736780284')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://kaalalifestyle.in/cdn/shop/files/2ae3fbfc-032e-4ef3-9812-8309ca3f138d.jpg?v=1713162287&width=1445" alt="Lamp">
+    <h3>Galaxy Crystal Ball Night Lamp</h3>
+    <p>Price: ₹2,000</p>
+    <button onclick="addToOrders('Galaxy Crystal Ball Night Lamp','₹2,000','https://kaalalifestyle.in/cdn/shop/files/2ae3fbfc-032e-4ef3-9812-8309ca3f138d.jpg?v=1713162287&width=1445')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.homedecorcompany.in/cdn/shop/files/71SY8l5rTFL._AC_SL1500.jpg?v=1720696509" alt="Lamp">
+    <h3>Moon Bedroom Beside Wall Lamp</h3>
+    <p>Price: ₹20,000</p>
+    <button onclick="addToOrders('Moon Bedroom Beside Wall Lamp','₹20,000','https://www.homedecorcompany.in/cdn/shop/files/71SY8l5rTFL._AC_SL1500.jpg?v=1720696509')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i5.walmartimages.com/asr/3b0eacde-6a82-46ce-b06c-2067f860cfc3.39a1b2f51a1e533e9ef0b32888d11788.jpeg" alt="Lamp">
+    <h3>Decor Chronicle Panda Hanging Lamp</h3>
+    <p>Price: ₹5,000</p>
+    <button onclick="addToOrders('Decor Chronicle Panda Hanging Lamp','₹5,000','https://i5.walmartimages.com/asr/3b0eacde-6a82-46ce-b06c-2067f860cfc3.39a1b2f51a1e533e9ef0b32888d11788.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.urbanambiance.com/cdn/shop/products/uex8330-mid-century-modern-floor-lamp-19w-x-19d-x-62h-walnut-and-bronze-finish-hermann-collection-664607_1000x.jpg?v=1686433850" alt="Lamp">
+    <h3>Floor Retroussant Lamp</h3>
+    <p>Price: ₹12,000</p>
+    <button onclick="addToOrders('Floor Retroussant Lamp','₹12,000','https://www.urbanambiance.com/cdn/shop/products/uex8330-mid-century-modern-floor-lamp-19w-x-19d-x-62h-walnut-and-bronze-finish-hermann-collection-664607_1000x.jpg?v=1686433850')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+</body>
+</html>

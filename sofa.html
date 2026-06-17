@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Sofas</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color:  #d6ca1a;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modern Sofas</h1>
+  </header>
+
+  <div class="products">
+  <div class="product-card">
+    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRJn4iwPYVpx-Yb1Duj6uGnDR6eY04GrYD2iDC2u0-HzrX9-4iZ5Jm6wl10-3k0Nhc8q-B-8Svidhm68_N4LiDAKa3ucFPQiS177Q9q0Zw" alt="Sofa">
+    <h3>Aesthatic Cloud sofa</h3>
+    <p>Price: ₹34,999</p>
+    <button onclick="addToOrders('Aesthatic Cloud sofa','₹34,999','https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRJn4iwPYVpx-Yb1Duj6uGnDR6eY04GrYD2iDC2u0-HzrX9-4iZ5Jm6wl10-3k0Nhc8q-B-8Svidhm68_N4LiDAKa3ucFPQiS177Q9q0Zw')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://mysleepyhead.com/media/catalog/product/m/o/modern_sofa_13.jpg?auto=webp&format=pjpg&fit=cover" alt="Sofa">
+    <h3>L Shaped Grey Colour Sofa</h3>
+    <p>Price: ₹36,000</p>
+    <button onclick="addToOrders('L Shaped Grey Colour Sofa','₹36,000','https://mysleepyhead.com/media/catalog/product/m/o/modern_sofa_13.jpg?auto=webp&format=pjpg&fit=cover')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.estre.in/cdn/shop/files/1-min_ad655fee-4b6d-4daa-b0a4-f017978b6376.jpg?v=1743762867" alt="Sofa">
+    <h3>Estre Calvert Signnatur Sofa</h3>
+    <p>Price: ₹50,000</p>
+    <button onclick="addToOrders('Estre Calvert Signnatur Sofa','₹50,000','https://www.estre.in/cdn/shop/files/1-min_ad655fee-4b6d-4daa-b0a4-f017978b6376.jpg?v=1743762867')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.lakkadhaara.com/cdn/shop/products/Parma-Solid-Wood-Sofa-Lakkadhaara-23334595166288.jpg?v=1744001724&width=990" alt="Sofa">
+    <h3>Parma Solid Wood Sofa</h3>
+    <p>Price: ₹20,599</p>
+    <button onclick="addToOrders('Parma Solid Wood Sofa','₹20,599','https://www.lakkadhaara.com/cdn/shop/products/Parma-Solid-Wood-Sofa-Lakkadhaara-23334595166288.jpg?v=1744001724&width=990')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.yhomebaby.com/cdn/shop/products/D553E94E3A1C34D127B6B91B5E9EE742_1800x1800.jpg?v=1632815868" alt="Sofa">
+    <h3>Luxorious Green Leather Sofa</h3>
+    <p>Price: ₹30,999</p>
+    <button onclick="addToOrders('Luxorious Green Leather Sofa','₹30,999','https://www.yhomebaby.com/cdn/shop/products/D553E94E3A1C34D127B6B91B5E9EE742_1800x1800.jpg?v=1632815868')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/736x/28/29/84/282984cb02dde73d121906e4a2ed7e82.jpg" alt="Sofa">
+    <h3>Classical Luxury Sofa</h3>
+    <p>Price: ₹45,500</p>
+    <button onclick="addToOrders('Classical Luxury Sofa','₹45,500','https://i.pinimg.com/736x/28/29/84/282984cb02dde73d121906e4a2ed7e82.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.estre.in/cdn/shop/files/1_0a70eb5c-3e73-46d2-b4b4-fab5ac11be63.jpg?v=1743762650" alt="Sofa">
+    <h3>Customizable Sofa cum Bed</h3>
+    <p>Price: ₹60,000</p>
+    <button onclick="addToOrders('Customizable Sofa cum Bed','₹60,000','https://www.estre.in/cdn/shop/files/1_0a70eb5c-3e73-46d2-b4b4-fab5ac11be63.jpg?v=1743762650')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.amazinginteriors.co.nz/cdn/shop/files/sanette_3s_240x.jpg?v=1724451069" alt="Sofa">
+    <h3>Sanette Couch - 3 seater</h3>
+    <p>Price: ₹45,000</p>
+    <button onclick="addToOrders('Sanette Couch - 3 seater','₹45,000','https://www.amazinginteriors.co.nz/cdn/shop/files/sanette_3s_240x.jpg?v=1724451069')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://5.imimg.com/data5/SELLER/Default/2024/7/438208728/RW/UP/QB/214754006/untitled-1-0063-whatsapp-image-2024-07-14-at-3-43-17-pm-500x500.jpg" alt="Sofa">
+    <h3>Boucle Modern 2 Seater Cloud Sofa</h3>
+    <p>Price: ₹29,999</p>
+    <button onclick="addToOrders('Boucle Modern 2 Seater Cloud Sofa','₹29,999','https://5.imimg.com/data5/SELLER/Default/2024/7/438208728/RW/UP/QB/214754006/untitled-1-0063-whatsapp-image-2024-07-14-at-3-43-17-pm-500x500.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://p.globalsources.com/IMAGES/PDT/B1200877868/Sofa-Set.jpg" alt="Sofa">
+    <h3>Corner Modular Modern Sofa Living Room L Shape Couch</h3>
+    <p>Price: ₹70,000</p>
+    <button onclick="addToOrders('Corner Modular Modern Sofa Living Room L Shape Couch','₹70,000','https://p.globalsources.com/IMAGES/PDT/B1200877868/Sofa-Set.jpg')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+</body>
+</html>

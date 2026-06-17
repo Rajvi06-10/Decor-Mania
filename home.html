@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="header.css"/>
+  <title> Wood Style - Home</title>
+
+  <style>
+  
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Decor Mania</h1>
+    <nav>
+  <ul class="nav-links">
+   
+    <b><a href="#">Home</a></b>
+    <li class="dropdown">
+  <a href="#" id="productDropdownBtn" style="font-weight: bold;">Products</a>
+  <ul class="dropdown-menu" id="productDropdownMenu">
+    <li><a href="chair.html">Chairs</a></li>
+    <li><a href="sofa.html">Sofas</a></li>
+    <li><a href="bed.html">Beds</a></li>
+    <li><a href="lamp.html">Lamps</a></li>
+    <li><a href="kids.html">Kid Furniture</a></li>
+    <li><a href="game.html">Game Setup</a></li>
+    <li><a href="desk.html">Desk</a></li>
+    <li><a href="table.html">Tables</a></li>
+  </ul>
+</li>
+    
+    <li class="dropdown">
+  <b><a href="#" id="settingsDropdownBtn">Settings</a></b>
+  <ul class="dropdown-menu" id="settingsDropdownMenu">
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="orders.html">My Orders</a></li>
+    <li><a href="#">Theme</a></li> 
+    <li><a href="#">Saved Addresses</a></li>
+    <li><a href="#">Payment Methods</a></li>
+  </ul>
+</li>
+<b><a href="index.html">Logout</a></b>
+  </ul>
+</nav>
+  </header>
+
+  <div class="hero">
+    <h2>Modern Furniture for Every Room</h2>
+  </div>
+
+  <section class="products">
+     <a href="chair.html" style="text-decoration: none; color: inherit;">
+     <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.g3PaTe7brb4AT56z-21qaAHaHa&pid=Api&P=0&h=180%20%20%20more%20pic%20lke%20taht" alt="Chair" />
+      <b><h2>MODERN CHAIRS</h2></b>
+      <p>STARTING PRICE ₹1,999</p>
+    </div>
+     </a>
+    <a href="sofa.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.onvKkJpFHW4XmJcd3ewRZAHaHa&pid=Api&P=0&h=180%20%20like%20more" alt="Sofa" />
+      <B><h2>MODERN SOFAS</h2></B>
+      <p>STARTING PRICE ₹20,000</p>
+    </div>
+    </a>
+    <a href="desk.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://tse1.mm.bing.net/th?id=OIP.z4WUPdCO0aEV9N2ZVIAOWgAAAA&pid=Api&P=0&h=180%20%20%20more%20like" alt="Desk" />
+      <B><h2>WORK DESK</h2></B>
+      <p>STARTING PRICE ₹3,299</p>
+    </div>
+    </a>
+    <a href="lamp.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://i5.walmartimages.com/asr/806b59bd-d78e-4930-9b65-36f334c737d6.a9d8dcf7a175a89c733a301b27845b30.jpeg" alt="lamp" />
+      <B><h2>MODERN LAMPS</h2></B>
+      <p>STARTING PRICE ₹1,999</p>
+    </div>
+    </a>
+    <a href="bed.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/originals/eb/88/e3/eb88e350957964a0005ac44b1b1353e4.jpg" alt="beds" />
+      <B><h2>MODERN BEDS</h2></B>
+      <p>STARTING PRICE ₹30,000</p>
+    </div>
+    </a>
+    <a href="table.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://cdn.shopify.com/s/files/1/0891/4784/files/White_Dining_Table.png?v=1694495914" alt="TABLES" />
+      <B><h2> DINING TABLES</h2></B>
+      <p>STARTING PRICE ₹9,999</p>
+    </div>
+    </a>
+    <a href="game.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://i.pinimg.com/originals/e3/c3/c7/e3c3c7875997340077b29c68a0eb0e6d.jpg" alt="TABLES" />
+      <B><h2>ALL GAMING SETUP</h2></B>
+      <p>STARTING PRICE ₹1,000</p>
+    </div>
+    </a>
+    <a href="kids.html" style="text-decoration: none; color: inherit;">
+    <div class="product-card">
+      <img src="https://storables.com/wp-content/uploads/2019/10/pinewood-1024x1024.jpg" alt="bunk beds" />
+      <B><h2>KIDS FURNITURE</h2></B>
+      <p>STARTING PRICE ₹10,999</p>
+    </div>
+    </a>
+</section>
+  <footer>
+    <p>&copy; 2025 House Style. All rights reserved.</p>
+  </footer>
+  <script>
+  
+   const btn = document.getElementById("productDropdownBtn");
+  const menu = document.getElementById("productDropdownMenu");
+
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
+    menu.classList.toggle("show");
+  });
+
+  window.addEventListener("click", function(e) {
+    if (!btn.contains(e.target) && !menu.contains(e.target)) {
+      menu.classList.remove("show");
+    }
+  }); 
+
+  document.getElementById("settingsDropdownBtn").addEventListener("click", function (e) {
+  e.preventDefault();
+  const settingsMenu = document.getElementById("settingsDropdownMenu");
+  settingsMenu.classList.toggle("show");
+});
+window.addEventListener("click", function(e) {
+  const productBtn = document.getElementById("productDropdownBtn");
+  const productMenu = document.getElementById("productDropdownMenu");
+  const settingsBtn = document.getElementById("settingsDropdownBtn");
+  const settingsMenu = document.getElementById("settingsDropdownMenu");
+
+  if (!productBtn.contains(e.target) && !productMenu.contains(e.target)) {
+    productMenu.classList.remove("show");
+  }
+
+  if (!settingsBtn.contains(e.target) && !settingsMenu.contains(e.target)) {
+    settingsMenu.classList.remove("show");
+  }
+});
+</script>
+
+</body>
+</html>  

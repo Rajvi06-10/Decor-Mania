@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gaming furniture</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color:  #d6ca1a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>All Gaming Furniture</h1>
+  </header>
+
+  <div class="products">
+  <div class="product-card">
+    <img src="https://i5.walmartimages.com/asr/561f52ac-44f3-4fe5-b83c-595dfd9fd95f.8af9873938d8f36a0bc00c924255fa94.jpeg" alt="Chair">
+    <h3>Flash Furniture X40 Gaming Chair</h3>
+    <p>Price: ₹1,299</p>
+    <button onclick="addToOrders('Flash Furniture X40 Gaming Chair','₹1,299','https://i5.walmartimages.com/asr/561f52ac-44f3-4fe5-b83c-595dfd9fd95f.8af9873938d8f36a0bc00c924255fa94.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.ikea.com/in/en/images/products/huvudspelare-gaming-desk-and-chair-black__1128251_pe876513_s5.jpg?f=xxs" alt="Chair">
+    <h3>HUVUDSPELARE Gaming desk and chair, black</h3>
+    <p>Price: ₹15,000</p>
+    <button onclick="addToOrders('HUVUDSPELARE Gaming desk and chair, black','₹15,000','https://www.ikea.com/in/en/images/products/huvudspelare-gaming-desk-and-chair-black__1128251_pe876513_s5.jpg?f=xxs')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.ikea.com/in/en/images/products/lanespelare-accessories-stand__1083065_pe858960_s5.jpg?f=xxs" alt="stand">
+    <h3>LÅNESPELARE Accessories stand</h3>
+    <p>Price: ₹1,990</p>
+    <button onclick="addToOrders('LÅNESPELARE Accessories stand','₹1,990','https://www.ikea.com/in/en/images/products/lanespelare-accessories-stand__1083065_pe858960_s5.jpg?f=xxs')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/41EqeTWGDLL._SX300_SY300_QL70_FMwebp_.jpg" alt="desk & Chair">
+    <h3>White Mulberry Gaming Desk, Computer Desk with Carbon Fiber Surface, Z Shaped Gaming Table</h3>
+    <p>Price: ₹7,599</p>
+    <button onclick="addToOrders('White Mulberry Gaming Desk, Computer Desk with Carbon Fiber Surface, Z Shaped Gaming Table','₹7,599','https://m.media-amazon.com/images/I/41EqeTWGDLL._SX300_SY300_QL70_FMwebp_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://images.woodenstreet.de/image/cache/data/DROGO/Gaming+Chair/DGC003-BL/01-750x650.jpg" alt="Chair">
+    <h3>Racer PU Leather High-Density Foam Blue Gaming Chair</h3>
+    <p>Price: ₹19,990</p>
+    <button onclick="addToOrders('Racer PU Leather High-Density Foam Blue Gaming Chair','₹19,990','https://images.woodenstreet.de/image/cache/data/DROGO/Gaming+Chair/DGC003-BL/01-750x650.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.ikea.com/in/en/images/products/utespelare-gaming-desk-black__0997777_pe822755_s5.jpg?f=xxs" alt="Chair">
+    <h3>best seller Gaming desk, black, 160x80 cm (63x31 1/2 ")</h3>
+    <p>Price: ₹13,990</p>
+    <button onclick="addToOrders('best seller Gaming desk, black, 160x80 cm 63x31 1/2','₹13,990','https://www.ikea.com/in/en/images/products/utespelare-gaming-desk-black__0997777_pe822755_s5.jpg?f=xxs')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/81+vRT2cWEL._AC_UF480,480_SR480,480_.jpg" alt="Chair">
+    <h3>Designed in Denmark, High-Back Italian Leather Gaming Ergonomic Chair with Footrest</h3>
+    <p>Price: ₹12,990</p>
+    <button onclick="addToOrders('Designed in Denmark, High-Back Italian Leather Gaming Ergonomic Chair with Footrest','₹12,990','https://m.media-amazon.com/images/I/81+vRT2cWEL._AC_UF480,480_SR480,480_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/61m-hsvWkvS._AC_UL480_FMwebp_QL65_.jpg" alt="Chair">
+    <h3>TEEDOR Headphone Stand, RGB Gaming Headset Holder with 2 USB Charger Ports</h3>
+    <p>Price: ₹2,929</p>
+    <button onclick="addToOrders('TEEDOR Headphone Stand, RGB Gaming Headset Holder with 2 USB Charger Ports','₹2,929','https://m.media-amazon.com/images/I/61m-hsvWkvS._AC_UL480_FMwebp_QL65_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/61nTmIUB0LL._SX679_.jpg" alt="Chair">
+    <h3>Logitech Brio 100 Full HD Webcam for Meetings and Streaming</h3>
+    <p>Price: ₹2,995</p>
+    <button onclick="addToOrders('Logitech Brio 100 Full HD Webcam for Meetings and Streaming','₹2,995','https://m.media-amazon.com/images/I/61nTmIUB0LL._SX679_.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://m.media-amazon.com/images/I/81oOyGU1ZlL._AC_UF480,480_SR480,480_.jpg" alt="Chair">
+    <h3>Green Soul Vision Multi-Functional Ergonomic Gaming Chair, Premium Fabric</h3>
+    <p>Price: ₹18,990</p>
+    <button onclick="addToOrders('Green Soul Vision Multi-Functional Ergonomic Gaming Chair, Premium Fabric','₹18,990','https://m.media-amazon.com/images/I/81oOyGU1ZlL._AC_UF480,480_SR480,480_.jpg')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+</script>
+</body>
+</html>

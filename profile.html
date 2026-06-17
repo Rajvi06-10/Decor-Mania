@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://wallpaperaccess.com/full/6841.jpg'); /* 🌄 Change this if needed */
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(3px);
+    }
+
+    .profile-container {
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      margin: 50px auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-align: center;
+    }
+
+    .image-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-container img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      border: 3px solid #6299c9;
+      margin-bottom: 10px;
+    }
+
+    #imageUpload {
+      display: none;
+    }
+
+    .upload-btn {
+      background-color: #e0e0e0;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-bottom: 20px;
+      transition: background-color 0.2s ease;
+    }
+
+    .upload-btn:hover {
+      background-color: #ccc;
+    }
+
+    .profile-container h2 {
+      margin-bottom: 10px;
+    }
+
+    .profile-field {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    .profile-field input {
+      padding: 8px;
+      font-size: 18px;
+      width: 80%;
+      margin-top: 5px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background-color: #6299c9;
+      color: rgb(4, 4, 4);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background-color: #4d82b0;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <div class="profile-container">
+
+    <!-- Image Section -->
+    <div class="image-section">
+      <img src="" alt="Profile Picture" id="profilePic" />
+      <label for="imageUpload" class="upload-btn">Choose File</label>
+      <input type="file" id="imageUpload" accept="image/*" />
+    </div>
+
+    <!-- Profile Info -->
+    <h2>👤 My Profile</h2>
+    <div class="profile-field">
+      <label><strong>Name:</strong></label><br>
+      <span id="nameText">Mukti Bhanderi</span>
+      <input type="text" id="nameInput" value="Mukti Bhanderi" style="display:none;" />
+    </div>
+
+    <div class="profile-field">
+      <label><strong>Email:</strong></label><br>
+      <span id="emailText">mukti@example.com</span>
+      <input type="email" id="emailInput" value="mukti@example.com" style="display:none;" />
+    </div>
+
+    <div class="profile-field">
+      <label><strong>Phone:</strong></label><br>
+      <span id="phoneText">+91-9876543210</span>
+      <input type="text" id="phoneInput" value="+91-9876543210" style="display:none;" />
+    </div>
+
+    <b><button class="btn" onclick="toggleEdit()">Edit Profile</button></b>
+  </div>
+
+  <script>
+  let editing = false;
+
+  // Load saved data from localStorage on page load
+  window.onload = function() {
+    const savedName = localStorage.getItem("profileName");
+    const savedEmail = localStorage.getItem("profileEmail");
+    const savedPhone = localStorage.getItem("profilePhone");
+    const savedImage = localStorage.getItem("profileImage");
+
+    if (savedName) {
+      document.getElementById('nameText').innerText = savedName;
+      document.getElementById('nameInput').value = savedName;
+    }
+
+    if (savedEmail) {
+      document.getElementById('emailText').innerText = savedEmail;
+      document.getElementById('emailInput').value = savedEmail;
+    }
+
+    if (savedPhone) {
+      document.getElementById('phoneText').innerText = savedPhone;
+      document.getElementById('phoneInput').value = savedPhone;
+    }
+
+    if (savedImage) {
+      document.getElementById('profilePic').src = savedImage;
+    }
+  };
+
+  function toggleEdit() {
+    editing = !editing;
+
+    document.getElementById('nameText').style.display = editing ? 'none' : 'inline';
+    document.getElementById('emailText').style.display = editing ? 'none' : 'inline';
+    document.getElementById('phoneText').style.display = editing ? 'none' : 'inline';
+
+    document.getElementById('nameInput').style.display = editing ? 'inline' : 'none';
+    document.getElementById('emailInput').style.display = editing ? 'inline' : 'none';
+    document.getElementById('phoneInput').style.display = editing ? 'inline' : 'none';
+
+    const button = document.querySelector('.btn');
+    button.innerText = editing ? 'Save Profile' : 'Edit Profile';
+
+    if (!editing) {
+      const newName = document.getElementById('nameInput').value;
+      const newEmail = document.getElementById('emailInput').value;
+      const newPhone = document.getElementById('phoneInput').value;
+
+      document.getElementById('nameText').innerText = newName;
+      document.getElementById('emailText').innerText = newEmail;
+      document.getElementById('phoneText').innerText = newPhone;
+
+      localStorage.setItem("profileName", newName);
+      localStorage.setItem("profileEmail", newEmail);
+      localStorage.setItem("profilePhone", newPhone);
+    }
+  }
+
+  // Image Upload + Save in localStorage
+  document.getElementById('imageUpload').addEventListener('change', function(event) {
+    const reader = new FileReader();
+    reader.onload = function() {
+      const imageData = reader.result;
+      document.getElementById('profilePic').src = imageData;
+
+      localStorage.setItem("profileImage", imageData);
+    };
+    reader.readAsDataURL(event.target.files[0]);
+  });
+</script>
+
+</body>
+</html>      

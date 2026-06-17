@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Desks</title>
+  <style>
+    body {
+      background-color: #9b7a7a;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #5f3b3e;
+      color: rgb(253, 253, 253);
+      padding: 20px 60px;
+      text-align: center;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      width: 98%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 0px;
+    }
+
+    .product-card h3 {
+      margin: 10px 0 5px;
+      font-size: 18px;
+    }
+
+    .product-card p {
+      font-size: 18px;
+      color: #050505;
+    }
+
+    .product-card button {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #f5e72c;
+      color: rgb(20, 20, 20);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .product-card button:hover {
+      background-color: #d6ca1a;
+    }
+    @media (max-width: 768px) {
+    .products {
+      grid-template-columns: 1fr;
+      padding: 20px;
+    }
+
+    .product-card {
+      padding: 10px;
+    }
+
+    .product-card img {
+      height: auto;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+    }
+
+    .product-card p {
+      font-size: 14px;
+    }
+
+    .product-card button {
+      font-size: 14px;
+      padding: 8px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+  }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>All Desks For House & Office Work </h1>
+  </header>
+
+<div class="products">
+  <div class="product-card">
+    <img src="https://i5.walmartimages.com/asr/63a7cf66-70ab-4fc2-93c3-468726778d51.9202441f1425be7893ed82eb2a2e707c.jpeg" alt="desk">
+    <h3>Hoffree 360° Rotating Computer Desk with Storage Large Office Desk</h3>
+    <p>Price: ₹10,299</p>
+    <button onclick="addToOrders('Hoffree 360° Rotating Computer Desk with Storage Large Office Desk','₹10,299','https://i5.walmartimages.com/asr/63a7cf66-70ab-4fc2-93c3-468726778d51.9202441f1425be7893ed82eb2a2e707c.jpeg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/7b/2a/35/7b2a356b27043981832557a069da66af.png" alt="desk">
+    <h3>Mecor Computer Desk Study Writing Table for Home Office with 4 Storage Positions</h3>
+    <p>Price: ₹9,999</p>
+    <button onclick="addToOrders('Mecor Computer Desk Study Writing Table for Home Office with 4 Storage Positions','₹9,999','https://i.pinimg.com/originals/7b/2a/35/7b2a356b27043981832557a069da66af.png')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i2.wp.com/anguloconsulting.com/wp-content/uploads/2017/07/contemporary-desk-furniture-home-office.jpg" alt="desk">
+    <h3>Modern Contemporary Home Office Desk</h3>
+    <p>Price: ₹10,050</p>
+    <button onclick="addToOrders('Modern Contemporary Home Office Desk','₹10,050','https://i2.wp.com/anguloconsulting.com/wp-content/uploads/2017/07/contemporary-desk-furniture-home-office.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/c9/e3/89/c9e389abd73a11740d59accf68b9a7c4.jpg" alt="desk">
+    <h3>This Double Computer Desk Creates The Perfect Solution For Office</h3>
+    <p>Price: ₹11,599</p>
+    <button onclick="addToOrders('This Double Computer Desk Creates The Perfect Solution For Office','₹11,599','https://i.pinimg.com/originals/c9/e3/89/c9e389abd73a11740d59accf68b9a7c4.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/f2/2c/f2/f22cf25eaa6698d507dd705896af2019.jpg" alt="Desk">
+    <h3>Modern Desk built In Desk With Cabinets</h3>
+    <p>Price: ₹8,999</p>
+    <button onclick="addToOrders('Modern Desk built In Desk With Cabinets','₹8,999','https://i.pinimg.com/originals/f2/2c/f2/f22cf25eaa6698d507dd705896af2019.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/736x/9d/d3/e2/9dd3e21eb6d217e61a857b6a03912968.jpg" alt="Desk">
+    <h3>Home Office Furniture+wooden style</h3>
+    <p>Price: ₹20,599</p>
+    <button onclick="addToOrders('Home Office Furniture+wooden style','₹20,599','https://i.pinimg.com/736x/9d/d3/e2/9dd3e21eb6d217e61a857b6a03912968.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.modernohouse.com/wp-content/uploads/2021/03/s-l1600-63-2048x2048.jpg" alt="Desk">
+    <h3>Black L-Shaped Modern Desk</h3>
+    <p>Price: ₹6,099</p>
+    <button onclick="addToOrders('Black L-Shaped Modern Desk','₹6,099','https://www.modernohouse.com/wp-content/uploads/2021/03/s-l1600-63-2048x2048.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/f3/78/0e/f3780ed347f51152852712e46e972a48.jpg" alt="desk">
+    <h3>Contemporary 2 Person T Shape Desk with Glass Accent Storage Cabinets</h3>
+    <p>Price: ₹15,000</p>
+    <button onclick="addToOrders('Contemporary 2 Person T Shape Desk with Glass Accent Storage Cabinets','₹15,000','https://i.pinimg.com/originals/f3/78/0e/f3780ed347f51152852712e46e972a48.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i.pinimg.com/originals/12/68/fb/1268fb0facb070077726862182fc9240.jpg" alt="desk">
+    <h3>This modern computer desk is compact in size and is ideal for smaller spaces</h3>
+    <p>Price: ₹7,000</p>
+    <button onclick="addToOrders('This modern computer desk is compact in size and is ideal for smaller spaces','₹7,000','https://i.pinimg.com/originals/12/68/fb/1268fb0facb070077726862182fc9240.jpg')"><b>Buy Now</b></button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://i5.walmartimages.com/asr/1aac5a87-fbfa-4bee-99a8-86e3e226ba2f.1f4be7d8b959618134a38648172663a9.jpeg" alt="desk">
+    <h3>BELLEZE Corner L-Shaped Home Office Computer Desk - Kent (Light Grey)</h3>
+    <p>Price: ₹12,000</p>
+    <button onclick="addToOrders('BELLEZE Corner L-Shaped Home Office Computer Desk - Kent (Light Grey)','₹12,000','https://i5.walmartimages.com/asr/1aac5a87-fbfa-4bee-99a8-86e3e226ba2f.1f4be7d8b959618134a38648172663a9.jpeg')"><b>Buy Now</b></button>
+  </div>
+</div>
+
+<script>
+  function addToOrders(name, price, image) {
+    let orders = JSON.parse(localStorage.getItem("orders")) || [];
+
+    // Check for duplicate
+    const exists = orders.some(item => item.name === name);
+
+    if (exists) {
+      // Already ordered, redirect
+      alert("You already added this product to your orders. Redirecting...");
+      window.location.href = "orders.html";
+      return;
+    }
+
+    // Else, add to order
+    orders.push({ name: name, price: price, image: image });
+    localStorage.setItem("orders", JSON.stringify(orders));
+    alert(name + " added to your orders!");
+  }
+
+</script>
+</body>
+</html>
